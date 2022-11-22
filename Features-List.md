@@ -2,9 +2,9 @@
 # Feature List
 
 ## Users sign in / login in
-  * Signup
-  * Login
-  * Logout
+  * Signup: user can signup for the application
+  * Login: user with an account can login
+  * Logout: a logged in user can logout
   * Demo user
 
 ***
