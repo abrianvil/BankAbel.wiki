@@ -19,7 +19,7 @@ As a registered and authorized user, I want to log out through the log out butto
 # Accounts
 As a registered and authorized user, I want to have the option to create accounts other than the default accounts.
  * As a account owner:
-   - In the navbar under the accounts section, I'd like to not only be able to see my accounts, edit an account, delete an account, but be able to create a new one. 
+   - In the navbar, under the accounts section, I'd like to not only be able to see my accounts, edit an account, delete an account, but be able to create a new one. with easily located buttons to execute their perspective actions.
    * I want the option to be able to add money into my account.
 
    
