@@ -39,7 +39,7 @@
 ## Money Request (FULL CRUD)
 * logged in users
   * Create: user can send a money request to another user
-  * Read: user can see all of money requests
+  * Read: user can see all their received/made money requests
   * Update: user can edit a money request if it hasn't been resolve by the receiving user
   * Delete: user can delete a money request if it hasn't been resolve by the receiving user
 
@@ -48,7 +48,7 @@
 ## Messaging(READ-CREATE)
 * logged in users
   * Create: user can create message to send with a request or a transaction
-  * Read: user can see all of his sent messages and the one he receives
+  * Read: user can see all of his sent messages and the ones he receives
 
 ***
 
