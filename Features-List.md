@@ -5,6 +5,7 @@
   * Signup
   * Login
   * Logout
+  * Demo user
 
 ***
 
