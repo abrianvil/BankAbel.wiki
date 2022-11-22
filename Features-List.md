@@ -31,9 +31,9 @@
 
 ## Messaging(READ-CREATE)
 * logged in users
- * Create: user can create message to send with a request or a transaction
- * Read: user can see all of his sent messages and the one he receives
+  * Create: user can create message to send with a request or a transaction
+  * Read: user can see all of his sent messages and the one he receives
 
 ## Page Theme editor(EDIT)
-*logged in users
- * Update: user can edit his page theme
+* logged in users
+  * Update: user can edit his page theme
