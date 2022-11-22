@@ -1,9 +1,9 @@
 
 # Feature List
-## Users sign in / login in
- * Signup
- * Login
- * Logout
+* Users sign in / login in
+  * Signup
+  * Login
+  * Logout
 
 ## Accounts(FULL CRUD)
 * logged in users
@@ -13,9 +13,9 @@
 
 ## Transactions (FULL CRUD)
 * logged in users
- * Create: user can create different type of accounts
- * Read: user can see all of there accounts
- * Update: user can edit account details
+  * Create: user can create different type of accounts
+  * Read: user can see all of there accounts
+  * Update: user can edit account details
 
 ## Shared account (FULL CRUD)
 * logged in users
