@@ -19,9 +19,9 @@
 
 ## Transactions (FULL CRUD)
 * logged in users
-  * Create: user can create different type of accounts
-  * Read: user can see all of there accounts
-  * Update: user can edit account details
+  * Create: user can create a transaction between himself an another user
+  * Read: user can see all of there pending/made transactions
+  * Update: user can edit a scheduled transaction if it's not past the due date
 
 ***
 
