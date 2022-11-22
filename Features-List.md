@@ -1,7 +1,7 @@
 
 # Feature List
 
-* Users sign in / login in
+## Users sign in / login in
   * Signup
   * Login
   * Logout
