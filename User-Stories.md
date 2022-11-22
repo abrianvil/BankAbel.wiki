@@ -23,11 +23,11 @@ As a registered and authorized user, I want to have the option to create account
   * Delete an account.
   * Update an account.
 
-# Wire transfers
-As an account owner, i want to have the option to transfer money into other users account.
+# Transaction
+As an account owner, I want to have the option to transfer money into other users account.
 
 * As a account owner:
-  * I want the option to create scheduled wire transfers.
-  * Cancel a transfer if the schedule time has not pass.
-  * Edit a transfer if the schedule time has not pass.
+  * I want the option to create scheduled transactions.
+  * Cancel a transaction if the schedule time has not pass.
+  * Edit a transaction if the schedule time has not pass.
 
