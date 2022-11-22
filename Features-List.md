@@ -27,17 +27,17 @@
 
 ## Shared account (FULL CRUD)
 * logged in users
-  * Create: user can create different type of accounts
-  * Read: user can see all of there accounts
-  * Update: user can edit account details
+  * Create: user can create shared account with another user
+  * Read: user can see all of there shared accounts
+  * Update: user/ shared account owner can edit account details
 
 ***
 
 ## Money Request (FULL CRUD)
 * logged in users
-  * Create: user can create different type of accounts
-  * Read: user can see all of there accounts
-  * Update: user can edit account details
+  * Create: user can send a money request to another user
+  * Read: user can see all of money requests
+  * Update: user can edit a money request if it hasn't been resolve by the receiving user
 
 ***
 
