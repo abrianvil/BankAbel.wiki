@@ -6,19 +6,19 @@
  * Logout
 
 ## Accounts(FULL CRUD)
- ### logged in users
+* logged in users
  * Create: user can create different type of accounts
  * Read: user can see all of there accounts
  * Update: user can edit account details
 
 ## Transactions (FULL CRUD)
- ### logged in users
+* logged in users
  * Create: user can create different type of accounts
  * Read: user can see all of there accounts
  * Update: user can edit account details
 
 ## Shared account (FULL CRUD)
- ### logged in users
+* logged in users
  * Create: user can create different type of accounts
  * Read: user can see all of there accounts
  * Update: user can edit account details
