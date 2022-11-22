@@ -7,9 +7,9 @@
 
 ## Accounts(FULL CRUD)
 * logged in users
- * Create: user can create different type of accounts
- * Read: user can see all of there accounts
- * Update: user can edit account details
+  * Create: user can create different type of accounts
+  * Read: user can see all of there accounts
+  * Update: user can edit account details
 
 ## Transactions (FULL CRUD)
 * logged in users
