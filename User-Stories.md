@@ -27,6 +27,6 @@ As a registered and authorized user, I want to have the option to create account
 As an account owner, I want to have the option to transfer money into other users account.
 * As a account owner:
   * I want the option to create scheduled transactions, with an action confirmation option.
-  * I want to be able to cancel a transaction if the schedule time has not pass.
+  * I want to be able to cancel a transaction if the schedule time has not pass, with an action confirmation option.
   * I want to be able to Edit a transaction if the schedule time has not pass.
 
