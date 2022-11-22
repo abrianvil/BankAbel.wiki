@@ -1,9 +1,12 @@
 
 # Feature List
+
 * Users sign in / login in
   * Signup
   * Login
   * Logout
+
+***
 
 ## Accounts(FULL CRUD)
 * logged in users
