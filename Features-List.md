@@ -14,11 +14,15 @@
   * Read: user can see all of there accounts
   * Update: user can edit account details
 
+***
+
 ## Transactions (FULL CRUD)
 * logged in users
   * Create: user can create different type of accounts
   * Read: user can see all of there accounts
   * Update: user can edit account details
+
+***
 
 ## Shared account (FULL CRUD)
 * logged in users
@@ -26,16 +30,22 @@
   * Read: user can see all of there accounts
   * Update: user can edit account details
 
+***
+
 ## Money Request (FULL CRUD)
 * logged in users
   * Create: user can create different type of accounts
   * Read: user can see all of there accounts
   * Update: user can edit account details
 
+***
+
 ## Messaging(READ-CREATE)
 * logged in users
   * Create: user can create message to send with a request or a transaction
   * Read: user can see all of his sent messages and the one he receives
+
+***
 
 ## Page Theme editor(EDIT)
 * logged in users
