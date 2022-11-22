@@ -14,6 +14,7 @@
   * Create: user can create different type of accounts
   * Read: user can see all of there accounts
   * Update: user can edit account details
+  * Delete: user can delete an account
 
 ***
 
@@ -22,6 +23,7 @@
   * Create: user can create a transaction between himself an another user
   * Read: user can see all of there pending/made transactions
   * Update: user can edit a scheduled transaction if it's not past the due date
+  * Delete: user can cancel a transaction if it's not past the due date
 
 ***
 
@@ -29,7 +31,8 @@
 * logged in users
   * Create: user can create shared account with another user
   * Read: user can see all of there shared accounts
-  * Update: user/ shared account owner can edit account details
+  * Update: user/shared account owner can edit shared account details
+  * Delete: user/shared account owner can delete a shared account
 
 ***
 
