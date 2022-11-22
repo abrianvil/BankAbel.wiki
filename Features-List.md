@@ -41,6 +41,7 @@
   * Create: user can send a money request to another user
   * Read: user can see all of money requests
   * Update: user can edit a money request if it hasn't been resolve by the receiving user
+  * Delete: user can delete a money request if it hasn't been resolve by the receiving user
 
 ***
 
