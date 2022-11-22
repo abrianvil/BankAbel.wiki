@@ -10,6 +10,7 @@ As an unregistered and unauthorized user, I want to have the option to signup fo
 ## Log in
 As a registered and authorized user, I want to verify authorization and log into BankAbel through the login page.
    * I want to enter my email address and password in a readable form.
+   * I want to be alerted if I enter the wrong login info in the login form
 
 ## Log out
 As a registered and authorized user, I want to log out through the log out button found on the navigation bar.
@@ -17,17 +18,15 @@ As a registered and authorized user, I want to log out through the log out butto
 
 # Accounts
 As a registered and authorized user, I want to have the option to create accounts other than the default accounts.
+ * As a account owner:
+   - In the navbar under the accounts section, I'd like to not only be able to see my accounts, edit an account, delete an account, but be able to create a new one. 
+   * I want the option to be able to add money into my account.
 
-* As a account owner:
-  * I want the option to be able to add money into my account.
-  * Delete an account.
-  * Update an account.
-
+   
 # Transaction
 As an account owner, I want to have the option to transfer money into other users account.
-
 * As a account owner:
-  * I want the option to create scheduled transactions.
-  * Cancel a transaction if the schedule time has not pass.
-  * Edit a transaction if the schedule time has not pass.
+  * I want the option to create scheduled transactions, with an action confirmation option.
+  * I want to be able to cancel a transaction if the schedule time has not pass.
+  * I want to be able to Edit a transaction if the schedule time has not pass.
 
