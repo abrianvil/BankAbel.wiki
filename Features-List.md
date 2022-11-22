@@ -26,8 +26,8 @@
 ## Money Request (FULL CRUD)
 * logged in users
   * Create: user can create different type of accounts
- * Read: user can see all of there accounts
- * Update: user can edit account details
+  * Read: user can see all of there accounts
+  * Update: user can edit account details
 
 ## Messaging(READ-CREATE)
 * logged in users
