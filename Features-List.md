@@ -22,8 +22,8 @@
 * logged in users
   * Create: user can create a transaction between himself an another user
   * Read: user can see all of there pending/made transactions
-  * Update: user can edit a scheduled transaction if it's not past the due date
-  * Delete: user can cancel a transaction if it's not past the due date
+  * Update: user can edit a transaction if it has not been completed.
+  * Delete: user can cancel a transaction if it has not been completed.
 
 ***
 
